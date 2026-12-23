@@ -10,8 +10,8 @@ python -m http.server 4173
 
 Then open `http://localhost:4173`.
 
-## Static hosting
-This MVP can be deployed to a static host. Configure SPA hash routing is already supported, so no rewrite is required.
+## GitHub Pages
+This is a static site and needs no build workflow. In the repository **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, then `main` and `/(root)`, and save. GitHub serves the root `index.html`; hash navigation works without rewrites.
 
 Before public use:
 1. Add a real identity provider.

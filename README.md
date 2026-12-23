@@ -43,7 +43,7 @@ Open `http://localhost:4173`.
 
 ## GitHub Pages
 
-The project includes a Pages deployment workflow in `.github/workflows/pages.yml`. After pushing the `main` branch to a GitHub repository, enable **Settings → Pages → Build and deployment → GitHub Actions**. The first successful workflow publishes the static site. The data is not secret-free production infrastructure; browser local storage is the only persistence.
+This static site can be served directly from the repository without a build workflow. In **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub publishes the site at `https://wiggins-118.github.io/again-website/`. Browser local storage is the only persistence.
 
 ## Proposed six-month roadmap
 1. Conduct one manually coordinated Innsbruck pilot with 4–6 circles.
