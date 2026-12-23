@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ea">
+  <meta name="description" content="AGAIN helps small groups meet around one activity, every week, for four weeks.">
+  <title>AGAIN — Don't just meet people. See them again.</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="modal">
+      <button class="modal-close" id="closeAuth" aria-label="Close">×</button>
+      <div class="eyebrow" style="color:var(--blue)">Local MVP</div>
+      <h2 id="authTitle">Start with a first circle</h2>
+      <p class="modal-intro">This demo stores a profile only in your browser. It is not account authentication and does not send or match with real people.</p>
+      <form id="authForm">
+        <div class="field"><label for="name">First name</label><input id="name" maxlength="40" autocomplete="given-name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="city">City</label><select id="city"><option>Innsbruck</option><option>Vienna</option><option>Graz</option><option>Salzburg</option><option>Munich</option></select></div>
+        <div class="field"><label for="interest">Primary interest</label><select id="interest"><option>Walking</option><option>Language</option><option>Chess</option><option>Making</option><option>Coworking</option></select></div>
+        <div class="field"><label for="preferredLanguage">Circle language</label><select id="preferredLanguage"><option>English</option><option>German</option></select></div>
+        <div class="field"><label for="availability">Weekly availability</label><select id="availability"><option>Weekday evenings</option><option>Saturday mornings</option><option>Sunday afternoons</option><option>Flexible</option></select></div>
+        <label class="check-row"><input id="adult" type="checkbox" required><span>I am 18 or older and understand this is a product prototype.</span></label>
+        <button class="btn modal-submit" type="submit">Create local profile <span aria-hidden="true">→</span></button>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
